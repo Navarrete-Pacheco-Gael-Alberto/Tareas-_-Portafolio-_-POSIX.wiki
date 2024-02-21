@@ -31,6 +31,7 @@
 # Virtual Box [Ubuntu - Linux]
 
 **Guía básica para instalar VirtualBox y Ubuntu:**
+
 Paso 1: Descargar e instalar VirtualBox.
 >- Visita el sitio web de Oracle VirtualBox: [Descargar VirtualBox](https://www.virtualbox.org/).
 >- Selecciona la versión adecuada para tu sistema operativo y sigue las instrucciones de instalación.
