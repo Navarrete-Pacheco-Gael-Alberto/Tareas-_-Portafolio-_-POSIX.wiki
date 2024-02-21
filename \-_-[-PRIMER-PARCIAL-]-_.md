@@ -83,3 +83,29 @@ Paso 5: Instalar Ubuntu en la máquina virtual
 > + Comunicación de procesos: Especifica un mecanismo simple de colas de mensajes para la comunicación entre procesos, identificadas por un nombre en un espacio de nombres dependiente de la implementación.
 > + Entrada/Salida Asíncrona: Define funciones que permiten la superposición del procesamiento de aplicaciones con operaciones de entrada/salida iniciadas por la aplicación, lo que permite que el proceso continúe ejecutando instrucciones mientras se lleva a cabo la operación de entrada/salida.
 > + Extensión de threads: Define interfaces para admitir múltiples actividades concurrentes (threads) dentro de cada proceso POSIX, diseñadas para sistemas multiprocesadores de memoria compartida con tiempos de cambio de contexto y de creación y destrucción más eficientes que los de los procesos.
+
+# ÁRBOL DE BASH
+
+ ```
+#!/bin/bash
+ ```
+
+# MENÚ BASH
+
+# Bash con los 18 scripts
+
+# **Ejercicio de calificaciones - Terminal Linux**
+
+Se usa mediante de "Pipe"
+
+ ```
+#!/bin/bash
+ ```
+
+# GIF de lo aprendido en el 1er Parcial
+
+# Script en bash
+
+# Menú con los 18 scripts
+
+# Compilar Linux
