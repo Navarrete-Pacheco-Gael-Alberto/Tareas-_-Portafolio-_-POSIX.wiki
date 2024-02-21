@@ -69,11 +69,11 @@ Paso 5: Instalar Ubuntu en la máquina virtual
 >
 >Se llevaron a cabo pruebas complementarias que acompañan al estándar POSIX, conocidas como "PCTS" en referencia al acrónimo "Posix Conformance Test >Suite". Debido a las tarifas elevadas impuestas por la IEEE por la documentación de POSIX y la negativa a publicar los estándares, se ha observado un >aumento en la adopción del modelo Single Unix Specification, un modelo abierto que acepta contribuciones a nivel global y se encuentra libremente >disponible en Internet. Este modelo fue desarrollado por The Open Group, y en 1997, el Grupo Austin introdujo modificaciones a POSIX, denominándolo >Single Unix Specification (Especificación Única de Unix).
 
-**UTILIZACIÓN DE POSIX**
-
-POSIX especifica interfaces de usuario y software al sistema operativo en 15 documentos distintos. Las interfaces estándar de línea de comandos y scripting están basadas en Korn Shell. Además de otros programas a nivel de usuario, servicios y utilidades como AWK, echo, ed y muchos más, se incluyen servicios a nivel de programa que definen estándares básicos de I/O (entrada/salida de archivos, terminal y servicios de red). También se especifica una API para bibliotecas de threading, ampliamente utilizada en diversos sistemas operativos.
-
-Desde que la IEEE comenzó a cobrar precios elevados por la documentación de POSIX y se negó a publicar los estándares, ha aumentado la preferencia por el modelo Single Unix Specification. Este modelo, de acceso libre en Internet, fue creado por The Open Group.
+>**UTILIZACIÓN DE POSIX**
+>
+>POSIX especifica interfaces de usuario y software al sistema operativo en 15 documentos distintos. Las interfaces estándar de línea de comandos y >scripting están basadas en Korn Shell. Además de otros programas a nivel de usuario, servicios y utilidades como AWK, echo, ed y muchos más, se incluyen >servicios a nivel de programa que definen estándares básicos de I/O (entrada/salida de archivos, terminal y servicios de red). También se especifica una >API para bibliotecas de threading, ampliamente utilizada en diversos sistemas operativos.
+>
+>Desde que la IEEE comenzó a cobrar precios elevados por la documentación de POSIX y se negó a publicar los estándares, ha aumentado la preferencia por el modelo Single Unix Specification. Este modelo, de acceso libre en Internet, fue creado por The Open Group.
 
 **FUNCIONALIDADES DE POSIX**
 
