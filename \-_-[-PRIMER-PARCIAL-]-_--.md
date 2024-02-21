@@ -2,6 +2,14 @@
 
 ![Screenshot 2024-02-21 174840](https://github.com/Navarrete-Pacheco-Gael-Alberto/Tareas-_-Portafolio-_-POSIX/assets/156935952/cc71d6ba-cb2e-4d03-85d4-c68777090d5b)
 
+# TAREA #998
+
+![Screenshot 2024-01-21 225309](https://github.com/Navarrete-Pacheco-Gael-Alberto/Tareas-_-Portafolio-_-POSIX/assets/156935952/ad8ab900-d91e-461b-9101-12c2e8132d57)
+
+# TAREA #997
+
+![Screenshot 2024-01-22 201902](https://github.com/Navarrete-Pacheco-Gael-Alberto/Tareas-_-Portafolio-_-POSIX/assets/156935952/030683ed-59ff-4d8c-998e-b11eef87b692)
+
 # TAREA #996
 
 **Ejecuta las siguientes instrucciones utilizando los commandos básicos, en la consola de Linux.**
