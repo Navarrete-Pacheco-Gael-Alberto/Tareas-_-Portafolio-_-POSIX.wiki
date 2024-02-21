@@ -75,11 +75,11 @@ Paso 5: Instalar Ubuntu en la máquina virtual
 >
 >Desde que la IEEE comenzó a cobrar precios elevados por la documentación de POSIX y se negó a publicar los estándares, ha aumentado la preferencia por el modelo Single Unix Specification. Este modelo, de acceso libre en Internet, fue creado por The Open Group.
 
-**FUNCIONALIDADES DE POSIX**
-
->- Sincronización de procesos: Define funciones para permitir la sincronización de procesos mediante semáforos contadores.
->- Memoria compartida: Proporciona espacios de direccionamiento independientes, aunque muchas aplicaciones, incluyendo las de tiempo real, requieren compartir grandes cantidades de datos de manera eficiente.
->- Señales de tiempo real: Facilita la notificación de eventos en el sistema, aunque no es completamente satisfactorio para aplicaciones de tiempo real debido a la falta de almacenamiento en colas y la falta de priorización.
->- Comunicación de procesos: Especifica un mecanismo simple de colas de mensajes para la comunicación entre procesos, identificadas por un nombre en un espacio de nombres dependiente de la implementación.
->- Entrada/Salida Asíncrona: Define funciones que permiten la superposición del procesamiento de aplicaciones con operaciones de entrada/salida iniciadas por la aplicación, lo que permite que el proceso continúe ejecutando instrucciones mientras se lleva a cabo la operación de entrada/salida.
->- Extensión de threads: Define interfaces para admitir múltiples actividades concurrentes (threads) dentro de cada proceso POSIX, diseñadas para sistemas multiprocesadores de memoria compartida con tiempos de cambio de contexto y de creación y destrucción más eficientes que los de los procesos.
+>**FUNCIONALIDADES DE POSIX**
+>
+> + Sincronización de procesos: Define funciones para permitir la sincronización de procesos mediante semáforos contadores.
+> + Memoria compartida: Proporciona espacios de direccionamiento independientes, aunque muchas aplicaciones, incluyendo las de tiempo real, requieren compartir grandes cantidades de datos de manera eficiente.
+> + Señales de tiempo real: Facilita la notificación de eventos en el sistema, aunque no es completamente satisfactorio para aplicaciones de tiempo real debido a la falta de almacenamiento en colas y la falta de priorización.
+> + Comunicación de procesos: Especifica un mecanismo simple de colas de mensajes para la comunicación entre procesos, identificadas por un nombre en un espacio de nombres dependiente de la implementación.
+> + Entrada/Salida Asíncrona: Define funciones que permiten la superposición del procesamiento de aplicaciones con operaciones de entrada/salida iniciadas por la aplicación, lo que permite que el proceso continúe ejecutando instrucciones mientras se lleva a cabo la operación de entrada/salida.
+> + Extensión de threads: Define interfaces para admitir múltiples actividades concurrentes (threads) dentro de cada proceso POSIX, diseñadas para sistemas multiprocesadores de memoria compartida con tiempos de cambio de contexto y de creación y destrucción más eficientes que los de los procesos.
