@@ -65,9 +65,9 @@ Paso 5: Instalar Ubuntu en la máquina virtual
 
 **Realizar una investigación de la unidad 1**
 
-POSIX (acrónimo de Portable Operating System Interface, donde la "X" proviene de UNIX como distintivo de la API) representa una norma formulada por la IEEE, que establece una interfaz estándar para sistemas operativos y entornos, incluyendo un intérprete de comandos o "shell". Este estándar fue concebido por Richard Stallman en la década de 1980, en respuesta a la solicitud de la IEEE de buscar un nombre fácil de recordar. La traducción del acrónimo es "Interfaz de Sistema Operativo Portable".
-
-Se llevaron a cabo pruebas complementarias que acompañan al estándar POSIX, conocidas como "PCTS" en referencia al acrónimo "Posix Conformance Test Suite". Debido a las tarifas elevadas impuestas por la IEEE por la documentación de POSIX y la negativa a publicar los estándares, se ha observado un aumento en la adopción del modelo Single Unix Specification, un modelo abierto que acepta contribuciones a nivel global y se encuentra libremente disponible en Internet. Este modelo fue desarrollado por The Open Group, y en 1997, el Grupo Austin introdujo modificaciones a POSIX, denominándolo Single Unix Specification (Especificación Única de Unix).
+>POSIX (acrónimo de Portable Operating System Interface, donde la "X" proviene de UNIX como distintivo de la API) representa una norma formulada por la >IEEE, que establece una interfaz estándar para sistemas operativos y entornos, incluyendo un intérprete de comandos o "shell". Este estándar fue >concebido por Richard Stallman en la década de 1980, en respuesta a la solicitud de la IEEE de buscar un nombre fácil de recordar. La traducción del >acrónimo es "Interfaz de Sistema Operativo Portable".
+>
+>Se llevaron a cabo pruebas complementarias que acompañan al estándar POSIX, conocidas como "PCTS" en referencia al acrónimo "Posix Conformance Test >Suite". Debido a las tarifas elevadas impuestas por la IEEE por la documentación de POSIX y la negativa a publicar los estándares, se ha observado un >aumento en la adopción del modelo Single Unix Specification, un modelo abierto que acepta contribuciones a nivel global y se encuentra libremente >disponible en Internet. Este modelo fue desarrollado por The Open Group, y en 1997, el Grupo Austin introdujo modificaciones a POSIX, denominándolo >Single Unix Specification (Especificación Única de Unix).
 
 **UTILIZACIÓN DE POSIX**
 
