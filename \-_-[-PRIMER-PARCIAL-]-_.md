@@ -102,7 +102,7 @@ Se usa mediante de "Pipe"
 #!/bin/bash
  ```
 
-# GIF de lo aprendido en el 1er Parcial
+# GIF de lo aprendido en el Primer Parcial
 
 # Script en bash
 
