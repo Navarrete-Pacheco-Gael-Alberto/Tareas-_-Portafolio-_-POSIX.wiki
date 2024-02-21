@@ -1,3 +1,7 @@
+# TAREA #999
+
+![Screenshot 2024-02-21 174840](https://github.com/Navarrete-Pacheco-Gael-Alberto/Tareas-_-Portafolio-_-POSIX/assets/156935952/cc71d6ba-cb2e-4d03-85d4-c68777090d5b)
+
 # TAREA #996
 
 **Ejecuta las siguientes instrucciones utilizando los commandos básicos, en la consola de Linux.**
