@@ -96,6 +96,11 @@ Paso 5: Instalar Ubuntu en la máquina virtual
 > + Entrada/Salida Asíncrona: Define funciones que permiten la superposición del procesamiento de aplicaciones con operaciones de entrada/salida iniciadas por la aplicación, lo que permite que el proceso continúe ejecutando instrucciones mientras se lleva a cabo la operación de entrada/salida.
 > + Extensión de threads: Define interfaces para admitir múltiples actividades concurrentes (threads) dentro de cada proceso POSIX, diseñadas para sistemas multiprocesadores de memoria compartida con tiempos de cambio de contexto y de creación y destrucción más eficientes que los de los procesos.
 
+# TAREA 990
+**Llevar una bitacora de clase en la wiki de su repositorio de tareas**
+
+![Screenshot 2024-02-21 192508](https://github.com/Navarrete-Pacheco-Gael-Alberto/Tareas-_-Portafolio-_-POSIX/assets/156935952/360ac1fb-6943-46d7-8674-ad2790ab63cf)
+
 # TAREA #995
 **Menu Bash**
  ```
@@ -337,6 +342,13 @@ echo "Valor final del contador: $cont"
  ```
 #!/bin/bash
  ```
+
+# TAREA #983
+**Convertir en un script los comandos del ejercicio de la prueba diagnostico que se resolvio en clase**
+ ```
+#!/bin/bash
+ ```
+**asciinema**
 
 # GIF de lo aprendido en el Primer Parcial
 
