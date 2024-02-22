@@ -158,6 +158,8 @@ done
 
 **Asciinema**
 
+![T995](https://github.com/Navarrete-Pacheco-Gael-Alberto/Tareas-_-Portafolio-_-POSIX/assets/156935952/203023e9-deb0-4820-9798-fdd8963cf461)
+
 # Bash con los 18 scripts
 
 # Ejercicio de calificaciones - Terminal Linux
