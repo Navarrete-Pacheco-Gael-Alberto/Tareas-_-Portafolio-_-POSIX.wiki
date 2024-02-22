@@ -415,7 +415,7 @@ netstat --help
 history
  ```
 **asciinema**
-
+![Tarea983](https://github.com/Navarrete-Pacheco-Gael-Alberto/Tareas-_-Portafolio-_-POSIX/assets/156935952/b7e7a2bc-fd36-44d1-81b5-f170c93f09c8)
 
 # GIF de lo aprendido en el Primer Parcial
 
