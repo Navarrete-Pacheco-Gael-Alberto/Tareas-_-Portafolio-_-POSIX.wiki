@@ -480,6 +480,8 @@ history
 
 # GIF de lo aprendido en el Primer Parcial
 
+![Tarea del GIF _ PERMISOS](https://github.com/Navarrete-Pacheco-Gael-Alberto/Tareas-_-Portafolio-_-POSIX/assets/156935952/8033ad0d-a52c-45a2-8eff-c879cd996395)
+
 # TAREA #980
 **Script en bash**
 
